@@ -1,4 +1,4 @@
-# zsv playground
+# Overview
 
 [zsv playground](https://liquidaty.github.io/zsv/) is a minimal terminal that
 runs in the browser.
