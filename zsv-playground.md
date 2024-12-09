@@ -52,21 +52,24 @@ playground.
 
 This section describes only the important ones:
 
-- `ls`
-  - Usage: `ls`
-  - Lists the content of the current directory i.e. `/home/zsv/`.
-  - No arguments and flags are supported.
 - `load`
   - Usage: `load`
-  - Loads the files from disk to the browser's filesystem.
+  - Load files from disk to the browser's filesystem.
   - Opens the file dialog box to navigate the disk and select file(s).
   - The existing files are overwritten i.e. force mode.
 - `save`
   - Usage: `save <filename> ...`
-  - Saves the files from the browser's filesystem to disk.
+  - Save files from the browser's filesystem to disk.
+- `download`
+  - Usage: `download <url> ...`
+  - Download files via URL(s) to the browser's filesystem.
+  - The existing files are overwritten i.e. force mode.
+- `ls`
+  - Usage: `ls`
+  - List the content of the current directory i.e. `/home/zsv/`.
 - `rm`
   - Usage: `rm <filename> ...`
-  - Removes files from the browser's filesystem.
+  - Remove files from the browser's filesystem.
   - No prompt i.e. force mode.
 
 ### Demo
